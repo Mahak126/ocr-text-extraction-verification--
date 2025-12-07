@@ -1,0 +1,5 @@
+{
+  "name": "DocuVerify OCR",
+  "description": "Intelligent document OCR extraction and data verification system using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
